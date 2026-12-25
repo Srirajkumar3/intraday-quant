@@ -1,0 +1,10 @@
+{
+  "name": "Intraday Quant Paper Trading",
+  "short_name": "Intraday Quant",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Educational intraday paper trading simulator",
+  "icons": []
+}
